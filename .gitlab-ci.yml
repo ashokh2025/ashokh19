@@ -1,0 +1,4 @@
+build_script:
+  image:alpine
+  script:
+    - echo "Building Script"
